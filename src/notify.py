@@ -11,10 +11,12 @@ def send(text: str) -> None:
         print("[notify] Telegram not configured:", text)
         return
     try:
-        requests.post(
+        r = requests.post(
             f"https://api.telegram.org/bot{token}/sendMessage",
             json={"chat_id": chat_id, "text": text[:4000], "disable_web_page_preview": False},
             timeout=30,
         )
+        if not r.ok:
+            print(f"[notify] Telegram HTTP {r.status_code}: {r.text[:200]}")
     except Exception as e:  # noqa: BLE001
         print("[notify] Telegram failed:", e)

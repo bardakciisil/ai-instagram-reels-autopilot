@@ -11,6 +11,10 @@ class VideoBlocked(Exception):
     """Veo refused the prompt (safety filter). The caller should try a new prompt."""
 
 
+class VideoTransient(Exception):
+    """Temporary Veo/Vertex problem. The caller should wait and retry the same prompt."""
+
+
 def generate(prompt: str, day: str, attempt: int) -> str:
     client = genai.Client(vertexai=True, project=config.PROJECT_ID, location=config.REGION)
     op = client.models.generate_videos(
@@ -34,6 +38,9 @@ def generate(prompt: str, day: str, attempt: int) -> str:
         op = client.operations.get(op)
 
     if op.error:
+        # 8 RESOURCE_EXHAUSTED, 9 FAILED_PRECONDITION ("try again in a few minutes"), 13 INTERNAL, 14 UNAVAILABLE
+        if op.error.get("code") in (8, 9, 13, 14):
+            raise VideoTransient(f"Veo temporary error: {op.error}")
         raise RuntimeError(f"Veo error: {op.error}")
     resp = op.response
     videos = (resp.generated_videos if resp else None) or []

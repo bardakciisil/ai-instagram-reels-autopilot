@@ -7,6 +7,7 @@ Usage:
 """
 import argparse
 import sys
+import time
 import traceback
 
 from . import instagram, notify, prompt_engine, state, storage, video_gen
@@ -56,6 +57,10 @@ def run(dry_run: bool) -> None:
                 run_doc.update(video_uri=uri)
                 state.save_run(day, video_uri=uri, attempts=attempt, status="video_ready")
                 print(f"Video: {uri}")
+            except video_gen.VideoTransient as e:
+                print(f"Transient: {e} — retrying in 90 s")
+                state.save_run(day, attempts=attempt)
+                time.sleep(90)
             except video_gen.VideoBlocked as e:
                 print(f"Blocked: {e}")
                 tried.add(run_doc.get("combo_key", ""))
