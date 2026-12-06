@@ -13,7 +13,7 @@ Every day at 12:00 (Istanbul), a Cloud Run Job wakes up, invents a brand-new cre
   <img alt="Docker" src="https://img.shields.io/badge/Docker-container-2496ED?logo=docker&logoColor=white">
 </p>
 
-> 🇹🇷 **Kısaca:** Her gün saat 12:00'de kendi kendine yeni bir fikir bulan, yapay zekâ ile sesli dikey video üreten, Türkçe açıklamasını yazan ve Instagram'da Reels olarak paylaşan, tamamen sunucusuz (serverless) bir içerik otomasyonu. İnsan müdahalesi gerektirmez; her adımı kaydeder, hata olursa kaldığı yerden devam eder ve Telegram'dan haber verir.
+> 🇹🇷 **Kısaca:** Her gün saat 12:00'de kendi kendine yeni bir fikir bulan, yapay zekâ ile sesli video üreten, Türkçe açıklamasını yazan ve Instagram'da Reels olarak paylaşan, tamamen sunucusuz (serverless) bir içerik otomasyonu. İnsan müdahalesi gerektirmez; her adımı kaydeder, hata olursa kaldığı yerden devam eder ve Telegram'dan haber verir.
 
 ---
 
