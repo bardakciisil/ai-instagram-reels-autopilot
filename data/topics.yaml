@@ -1,0 +1,67 @@
+# Prompt motoru her gün bu listelerden bir kombinasyon seçer.
+# Son 30 günde kullanılan obje+eylem kombinasyonları tekrar seçilmez.
+# İstediğin zaman satır ekleyip çıkarabilirsin (değişiklik sonrası yeniden deploy gerekir).
+
+objects:
+  - pink macaron
+  - pink cotton candy
+  - pink glycerin soap bar
+  - pink rose quartz crystal
+  - pink jelly cube
+  - pink chalk stick
+  - pink lipstick bullet
+  - pink candle wax
+  - pink frosted glass ornament
+  - pink dragon fruit
+  - pink watermelon slice
+  - pink meringue
+  - pink sugar-glass candy
+  - pink ice cube with frozen petals
+  - pink kinetic sand
+  - pink pressed eyeshadow pan
+  - pink bath bomb
+  - pink mochi
+  - pink peony bud
+  - pink grapefruit
+  - pink chocolate truffle
+  - pink sea salt block
+  - pink glitter slime
+  - pink tulip petals
+  - pink honeycomb toffee
+  - pink pearl string
+  - pink ceramic tile
+  - pink rock candy
+
+actions:
+  - biting into
+  - snapping in half
+  - slicing with a thin blade
+  - crushing between fingertips
+  - tearing apart
+  - squeezing
+  - pressing and cracking
+  - peeling
+  - dropping and shattering
+  - melting under a warm touch
+
+subjects:
+  - a hand with perfectly manicured blush-nude nails
+  - matte rose-nude lips (no face visible)
+  - a fluffy white cat
+  - a curious golden retriever puppy
+  - a small white rabbit
+  - two elegant hands with pearl rings
+
+seasonal:
+  "01": winter, snowy pink frost
+  "02": Valentine's Day, hearts and roses
+  "03": early spring, cherry blossoms
+  "04": spring, tulips
+  "05": late spring, peonies
+  "06": summer, fresh fruit
+  "07": summer, sun-warmed pastel tones
+  "08": late summer, golden-hour pink light
+  "09": early autumn, soft pink and amber
+  "10": autumn, pink and burnt-rose leaves
+  "11": cozy late autumn, candles
+  "12": festive winter holidays, pink ornaments and glitter
